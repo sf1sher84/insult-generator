@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/italian-greyhound-insult-app/static/css/main.e6c13ad2.css",
-    "main.js": "/italian-greyhound-insult-app/static/js/main.45691a7f.js",
-    "static/js/488.97406954.chunk.js": "/italian-greyhound-insult-app/static/js/488.97406954.chunk.js",
-    "index.html": "/italian-greyhound-insult-app/index.html",
-    "main.e6c13ad2.css.map": "/italian-greyhound-insult-app/static/css/main.e6c13ad2.css.map",
-    "main.45691a7f.js.map": "/italian-greyhound-insult-app/static/js/main.45691a7f.js.map",
-    "488.97406954.chunk.js.map": "/italian-greyhound-insult-app/static/js/488.97406954.chunk.js.map"
+    "main.css": "/insult-generator/static/css/main.e6c13ad2.css",
+    "main.js": "/insult-generator/static/js/main.3e2f2760.js",
+    "static/js/488.97406954.chunk.js": "/insult-generator/static/js/488.97406954.chunk.js",
+    "index.html": "/insult-generator/index.html",
+    "main.e6c13ad2.css.map": "/insult-generator/static/css/main.e6c13ad2.css.map",
+    "main.3e2f2760.js.map": "/insult-generator/static/js/main.3e2f2760.js.map",
+    "488.97406954.chunk.js.map": "/insult-generator/static/js/488.97406954.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.e6c13ad2.css",
-    "static/js/main.45691a7f.js"
+    "static/js/main.3e2f2760.js"
   ]
 }
